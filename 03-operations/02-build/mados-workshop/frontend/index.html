@@ -1,0 +1,68 @@
+<!doctype html>
+<!-- mados workshop — reference browse/curate view (read-only over the contract's GET endpoints). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mados — nugget ingest</title>
+<style>
+  :root { color-scheme: dark; }
+  body { font: 14px/1.5 ui-monospace, monospace; background: #0d1117; color: #c9d1d9; margin: 0; padding: 2rem; }
+  h1 { font-size: 1rem; letter-spacing: .1em; text-transform: uppercase; color: #58a6ff; }
+  .filters { margin-bottom: 1rem; display: flex; gap: .5rem; }
+  select { background: #161b22; color: #c9d1d9; border: 1px solid #30363d; padding: .3rem .5rem; }
+  .nugget { border: 1px solid #30363d; border-radius: 6px; padding: .8rem 1rem; margin-bottom: .6rem; background: #161b22; }
+  .nugget h2 { font-size: .9rem; margin: 0 0 .3rem; color: #e6edf3; }
+  .meta { font-size: .75rem; color: #8b949e; }
+  .badge { display: inline-block; padding: 0 .4rem; border-radius: 3px; font-size: .7rem; margin-right: .4rem; }
+  .b-lifecycle { background: #1f6feb33; color: #79c0ff; }
+  .b-authority { background: #23863633; color: #56d364; }
+  .b-channel { background: #bd561d33; color: #ffa657; }
+  .empty { color: #8b949e; }
+  code { color: #8b949e; font-size: .7rem; }
+</style>
+</head>
+<body>
+<h1>mados — nugget ingest</h1>
+<div class="filters">
+  <select id="f-channel"><option value="">all channels</option><option>github</option><option>youtube</option><option>reddit</option><option>web</option><option>internal</option></select>
+  <select id="f-lifecycle"><option value="">all lifecycle</option><option>TRIAGED</option><option>EVIDENCE_PENDING</option><option>ASSESSED</option><option>MADOS_CANDIDATE</option></select>
+  <select id="f-authority"><option value="">all authority</option><option>NONE</option><option>ADVISORY</option><option>OPERATOR</option></select>
+</div>
+<div id="list"><p class="empty">loading…</p></div>
+<script>
+const API = localStorage.getItem('mados-api') || 'http://127.0.0.1:8411';
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function load() {
+  const p = new URLSearchParams();
+  for (const k of ['channel','lifecycle','authority']) {
+    const v = document.getElementById('f-' + k).value;
+    if (v) p.set(k, v);
+  }
+  const list = document.getElementById('list');
+  try {
+    const res = await fetch(`${API}/v1/nuggets?${p}`);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    if (!data.nuggets.length) { list.innerHTML = '<p class="empty">no nuggets match</p>'; return; }
+    list.innerHTML = data.nuggets.map(n => `
+      <div class="nugget">
+        <h2>${esc(n.title)}</h2>
+        <div>
+          <span class="badge b-channel">${esc(n.channel)}</span>
+          <span class="badge b-lifecycle">${esc(n.lifecycle)}</span>
+          <span class="badge b-authority">${esc(n.authority)}</span>
+          <span class="meta">score ${n.relevance_score} · ${esc(n.priority)}</span>
+        </div>
+        ${n.verdict ? `<div class="meta">verdict: ${esc(n.verdict.disposition)} (raw: ${esc(n.verdict.raw_decision)}) — PASS ≠ PROMOTION</div>` : ''}
+        <div class="meta">${esc(n.id)} · <code>${esc(n.sha256?.slice(0, 16))}…</code> · ${esc(n.intaked_at)}</div>
+      </div>`).join('');
+  } catch (e) {
+    list.innerHTML = `<p class="empty">API unreachable at ${API} — set localStorage 'mados-api'. (${esc(e.message)})</p>`;
+  }
+}
+for (const k of ['channel','lifecycle','authority']) document.getElementById('f-' + k).addEventListener('change', load);
+load();
+</script>
+</body>
+</html>
