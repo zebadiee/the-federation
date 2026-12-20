@@ -1,8 +1,10 @@
 ---
-branch: 03-operations
-role: product
-worm: false
-status: review
+branch: 04-worm-ledger
+role: worm-record
+worm: true
+status: locked
+date: '2026-12-20'
+promoted-from: 03-operations/02-build/mados-workshop/shared/contract.md
 ---
 
 # mados Workshop — Nugget-Ingest Contract (v2 draft)
