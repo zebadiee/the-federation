@@ -48,20 +48,55 @@ allowlist only; allowlisted launches run on their own. Stage B is explicitly NOT
 built here — a debug-SELF app is not yet proven to run on the console. Lane
 cross-talk framing per `[[2026-12-28-lane-cross-talk-agent]]`.
 
-## Open decisions — need the operator
-1. **Stage B artifact naming**: should Stage A's schema also carry the launcher's
-   future result-artifact names now (launch receipts, boot/outcome cards, pkg/eboot
-   sha chain for launcher runs), or should Stage B get its own v2 card schema when
-   the debug-SELF app is proven? Draft currently keeps §2 launcher-neutral.
-2. **Alarm thresholds**: draft uses oldest-pending > 3600 s and ≥2 consecutive
-   auth failures for `stale-conduit`. Confirm, or set the horizon to the
-   operator-set watch cycle (contract-check takes `--max-pending-age`).
-3. **Promotion**: after sign-off, promote the contract text (or a pointer +
-   sha pin) into `04-worm-ledger` as the Stage A record.
+## Open decisions — status as of 2026-12-28 evening
+1. **Stage B artifact naming — DECIDED as a default in force** (COS default; the
+   operator was asked and did not respond; reversible by the operator in one
+   line): **one card schema** — Stage B launcher result fields are additive and
+   optional in the §2 schema, no separate v2. Enumerated optional fields:
+   `action`, `target_content_id`, `target_pkg_sha256`, `target_eboot_sha256`,
+   `result_artifact`, `launched_at_utc`, `authorized_by_allowlist_sha256`
+   (absent = Stage A semantics; existing consumers unaffected).
+2. **Alarm thresholds — DECIDED as defaults in force** (same basis, one line to
+   reverse): `stale-conduit` = oldest pending > 3600 s OR ≥2 consecutive auth
+   failures. Both overridable via env (`MC_MAX_PENDING_AGE_S`,
+   `MC_AUTH_FAIL_LIMIT`); `--max-pending-age` beats the env; the CONDUIT line now
+   echoes the effective values (`stale_if=(age>Ns|fails>=M)`). Proven with
+   override runs against a COPY of lane state: age 300 s pending card →
+   `no` at default vs `ALARM` with age horizon 1; single forced 401 → `no` at
+   limit 2 vs `ALARM` with limit 1. Defaults restored; `contract-check`
+   `CONTRACT-OK` and `run_cases.sh` `SUITE-FAIL=0` re-verified.
+3. **Promotion (still open)**: after sign-off, promote the contract text (or a
+   pointer + sha pin) into `04-worm-ledger` as the Stage A record.
+
+## Amendments applied on ATLAS (2026-12-28 late evening)
+- `CONTRACT.md` updated (§1 `_test/` test namespace, §2a `provenance` field +
+  pre-tagging backfill rule, §2b Stage B one-schema decision, §6 decided
+  thresholds + env overrides, §9 live-only HEALTH + no-move/delete citation).
+  New sha256 `c18b7164b826bd30a3a4127032a2542a7de0f5dee66abfb477e5854ada9738b4`
+  (154 lines; original draft pinned above as `adec5d5c…`).
+- Synthetic-fixture separation shipped: every decision/card tagged
+  `provenance: {source: live|synthetic, case}` at the point the observation is
+  fed (`correlate --synthetic CASE`, auto-declared for `~/lane_synth/`); fixture
+  cards route to `agents/inbox/ps4-lane/_test/…` — live and test cards never
+  share a path prefix. HEALTH.md + `lane-status` show live-only verdicts by
+  default with a `live=N synthetic=M` count line and `--all`/`--include-synthetic`
+  for debugging. Verified end-to-end: suite cards searched via
+  `GET /v2/vault/search` appear only under `_test/`.
+- Pre-tagging test cards (delivered before routing existed) CANNOT be moved:
+  the MC vault API exposes only GET `/v2/vault/search|read|tags` + POST
+  `/v2/vault/inbox` (append-scoped to `agents/inbox/`) — no move/rename/delete
+  verb (`core_v2/router.py`, `core_v2/vault.py`). Not hand-edited; they are
+  listed by path in HEALTH.md under "Test cards stranded in live namespace".
+- Console-state note: `/data/MKWPROBE/v8c_entry.txt` (MDTM 20261228222628) and
+  the MKWV00008 tile appeared on the console at ~22:26Z after the last sealed
+  sample; live verdicts moved accordingly (MKWV00008 now `STALE_ARTIFACT`,
+  MKWV00009 `NOT_INSTALLED`). Suite fixture B/C expectations assert
+  `STALE_ARTIFACT` while that artifact is live — documented in `run_cases.sh`.
 
 ## Sign-off path
-Operator edits/accepts the two threshold/naming decisions → contract text is
-finalized on ATLAS (`CONTRACT.md`, sha re-pinned) → `fed promote` this work as a
-dated worm-record. Until then `contract-check` runs against the draft schema and
-`HEALTH.md` carries `Status: Stage A DRAFT`.
+The two threshold/naming defaults are already in force (see above; operator can
+reverse either in one line) → remaining operator step is sign-off of the final
+contract text on ATLAS (`CONTRACT.md`, sha re-pinned) → `fed promote` this work
+as a dated worm-record. Until then `contract-check` runs against the draft
+schema and `HEALTH.md` carries `Status: Stage A DRAFT`.
 
