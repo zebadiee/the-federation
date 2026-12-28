@@ -1,3 +1,11 @@
+---
+branch: 05-link-index
+role: sidecar-index
+worm: false
+status: active
+date: '2026-12-28'
+---
+
 # Backlinks: /Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-27-federation-hardening-and-vision.md
 
 Sidecar file — the note itself is untouched. Links below were scored by `md_link.py` (see `05-link-index/links.json`).

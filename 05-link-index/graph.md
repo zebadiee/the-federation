@@ -1,3 +1,11 @@
+---
+branch: 05-link-index
+role: sidecar-index
+worm: false
+status: active
+date: '2026-12-28'
+---
+
 # Link graph (top edges)
 
 ```mermaid

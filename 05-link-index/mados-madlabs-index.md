@@ -1,3 +1,11 @@
+---
+branch: 05-link-index
+role: sidecar-index
+worm: false
+status: active
+date: '2026-12-28'
+---
+
 # MADOS <-> MAD_LABS link index
 
 Generated 2026-12-28 by `~/md_link.py`. Sidecar-only: no sealed note was opened for writing.
