@@ -1,0 +1,1705 @@
+{
+  "generated": "2026-12-28",
+  "params": {
+    "min_score": 4.0,
+    "topn": 6,
+    "weights": {
+      "sha256": 4,
+      "pkgid": 3,
+      "errcode": 3,
+      "commit": 3,
+      "tool": 2,
+      "link": 2,
+      "program": 1,
+      "node": 1
+    },
+    "penalty": {
+      "weak_types": [
+        "node",
+        "program"
+      ],
+      "factor": 0.25
+    },
+    "bonuses": {
+      "same_kind": 2.0,
+      "date_within_14d": 2.0
+    }
+  },
+  "notes": [
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-09_bs7671-rea-synthesis_ccbf44b1.md",
+      "corpus": "madlabs",
+      "kind": "note",
+      "date": "2026-12-09",
+      "title": "BS7671-Admissibility-Substrate \u2014 REA Analysis Synthesis",
+      "flags": [],
+      "entities": {
+        "program": [
+          "BS7671",
+          "MADOS",
+          "REA"
+        ],
+        "node": [
+          "ATHENA",
+          "HERMES",
+          "TALOS"
+        ],
+        "sha256": [
+          "ccbf44b197d98f13369e341beecfd5c726d7e51d7ce9ff6ee1ebdb572df27c4a"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-09_talos-9136_1d1366c8.md",
+      "corpus": "madlabs",
+      "kind": "note",
+      "date": "2026-12-09",
+      "title": "2026-12-09_talos-9136_1d1366c8.md",
+      "flags": [],
+      "entities": {
+        "node": [
+          "TALOS"
+        ],
+        "sha256": [
+          "1d1366c8c559da322389ce0fa30ffc34ca867fbc3cf85fb5b2f9b4e6e8773e75"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-10_churn-morluto_rea_6fc5248d.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-10",
+      "title": "Nightly Churn Proposal: `dyn_morluto_rea`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "6fc5248dadb16896412b63a0a874b2100e09528d02556fdeb97c7d1c87618428"
+        ],
+        "tool": [
+          "morluto/rea"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-10_staged-tool-rea-repo-inspector_fa00041f.md",
+      "corpus": "madlabs",
+      "kind": "staged-tool",
+      "date": "2026-12-10",
+      "title": "Staged Tool Proposal: `dyn_rea_repo_inspector`",
+      "flags": [],
+      "entities": {
+        "program": [
+          "REA"
+        ],
+        "sha256": [
+          "6404a013540c480c22a47155a08d5d63070998f2dcf3e05fa9fa6b260f491474",
+          "fa00041fb37ee124ec58051c17be992f664ce16145ecc313a64d050a593eba35"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-10_staged-tool-sindresorhus-slugify_639c3b0c.md",
+      "corpus": "madlabs",
+      "kind": "staged-tool",
+      "date": "2026-12-10",
+      "title": "Staged Tool Proposal: `dyn_sindresorhus_slugify`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "639c3b0ca3f8b287172f5afa05c9dab5874df207c63bfabab3c9b22e19b7312e",
+          "cd938e7805bc46290b401d11f678705035846268205d6a0f8b57e68d040337ea"
+        ],
+        "tool": [
+          "sindresorhus/slugify"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-10_staged-tool-tj-commander-js_53eb88f2.md",
+      "corpus": "madlabs",
+      "kind": "staged-tool",
+      "date": "2026-12-10",
+      "title": "Staged Tool Proposal: `dyn_tj_commander_js`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "53eb88f26f35244850f20afe22561047f746cb2514fb8b497f378ba5814fdbb9",
+          "f6aaca88e9a398527113f1d8f71acb07046c3a2258295759c73c9a985a285089"
+        ],
+        "tool": [
+          "tj/commander.js"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-11_assistant-deepseek-1421_996c17eb.md",
+      "corpus": "madlabs",
+      "kind": "assistant",
+      "date": "2026-12-11",
+      "title": "2026-12-11_assistant-deepseek-1421_996c17eb.md",
+      "flags": [],
+      "entities": {
+        "program": [
+          "MADOS"
+        ],
+        "node": [
+          "ENOCH-1",
+          "TALOS"
+        ],
+        "sha256": [
+          "996c17eb9e84eef7156f306345f5ee34639a2c48d472b0d02ccd58a018a671f6"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-11_assistant-deepseek-3312_1eb5018b.md",
+      "corpus": "madlabs",
+      "kind": "assistant",
+      "date": "2026-12-11",
+      "title": "2026-12-11_assistant-deepseek-3312_1eb5018b.md",
+      "flags": [],
+      "entities": {
+        "program": [
+          "MAD_LABS"
+        ],
+        "node": [
+          "ATLAS",
+          "ENOCH-1",
+          "HERMES",
+          "TALOS"
+        ],
+        "sha256": [
+          "1eb5018bcbaff3ff4556f8814306323c7c15de92372875f49f8a6df8a13b3ec0"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-11_assistant-frontier-4692_60a07929.md",
+      "corpus": "madlabs",
+      "kind": "assistant",
+      "date": "2026-12-11",
+      "title": "2026-12-11_assistant-frontier-4692_60a07929.md",
+      "flags": [],
+      "entities": {
+        "program": [
+          "MAD_LABS"
+        ],
+        "node": [
+          "ATLAS",
+          "ENOCH-1",
+          "HERMES",
+          "TALOS"
+        ],
+        "sha256": [
+          "60a0792943970c6c2133c8d9e27ab7ffd6fbe80150898c0d38ee117364336c57"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-11_churn-freecodecamp_freecodecamp_b5bea600.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-11",
+      "title": "Nightly Churn Proposal: `dyn_freecodecamp_freecodecamp`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "b5bea600bd45e23353e25b4e126b32c7ad064e968d12753b27144cceb79a345b"
+        ],
+        "tool": [
+          "freecodecamp/freecodecamp"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-11_churn-mattpocock_skills_58c547f0.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-11",
+      "title": "Nightly Churn Proposal: `dyn_mattpocock_skills`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "58c547f0b5f4a0a3af435cddf6c7a2cafd4fd76a3ccc555572c1e14198cb71ce"
+        ],
+        "tool": [
+          "mattpocock/skills"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-11_churn-obra_superpowers_3490d6e4.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-11",
+      "title": "Nightly Churn Proposal: `dyn_obra_superpowers`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "3490d6e4980187344ba678c8477a3fb4983e9fd747118c4c71c372a792c10f30"
+        ],
+        "tool": [
+          "obra/superpowers"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-11_churn-queue_staged-semantics_6f35cd14.md",
+      "corpus": "madlabs",
+      "kind": "churn-queue",
+      "date": "2026-12-11",
+      "title": "Churn Queue: `STAGED` must mean the artifact exists",
+      "flags": [],
+      "entities": {
+        "program": [
+          "MAD_LABS"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-11_operational-guard_remote-gateway-restart_efe0447a.md",
+      "corpus": "madlabs",
+      "kind": "operational-guard",
+      "date": "2026-12-11",
+      "title": "Operational Guard: remote gateway restart blocked by self-kill regex",
+      "flags": [],
+      "entities": {}
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-11_strata-migration-spec_265391b5.md",
+      "corpus": "madlabs",
+      "kind": "spec",
+      "date": "2026-12-11",
+      "title": "Strata MoE Inference Engine \u2014 Hardware Ground Truth & Deployment Runbook",
+      "flags": [],
+      "entities": {
+        "program": [
+          "MAD_LABS"
+        ],
+        "node": [
+          "ATLAS",
+          "ENOCH-1",
+          "HERMES",
+          "TALOS"
+        ],
+        "sha256": [
+          "265391b5aa9c3f1a6c0012279393cd9e84a1bf783e74b79b3726c217e1064c84"
+        ],
+        "tool": [
+          "niko1221/strata",
+          "niko1221/strata.git"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-12_churn-affaan_m_ecc_c9e874e4.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-12",
+      "title": "Nightly Churn Proposal: `dyn_affaan_m_ecc`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "c9e874e4b4f010d12c3c5f4f99b9e5252d0c1338c170ce5a80399ab8ce9dbb36"
+        ],
+        "tool": [
+          "affaan-m/ecc"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-12_churn-deepseek_ai_deepseek_harness_38e9c570.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-12",
+      "title": "Nightly Churn Proposal: `dyn_deepseek_ai_deepseek_harness`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "38e9c570243a8390b6f3362422997cc98630d510fc8e89564a434ecbbe87664f"
+        ],
+        "tool": [
+          "deepseek-ai/deepseek-harness"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-13_churn-nousresearch_hermes_agent_42a7e984.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-13",
+      "title": "Nightly Churn Proposal: `dyn_nousresearch_hermes_agent`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "42a7e98412f7fae12fac2312ed9b51c60e29db571e7a9c910dcc01f1a4b273c1"
+        ],
+        "tool": [
+          "nousresearch/hermes-agent"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-13_churn-torvalds_linux_f3682ca5.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-13",
+      "title": "Nightly Churn Proposal: `dyn_torvalds_linux`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "f3682ca585c70fcd27458e4a64083ffe546469f101281d38e6fff56df93ab296"
+        ],
+        "tool": [
+          "torvalds/linux"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-14_churn-anomalyco_opencode_bef1f401.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-14",
+      "title": "Nightly Churn Proposal: `dyn_anomalyco_opencode`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "bef1f401839f9c5ede7782bcdd156d4607981b3f27d4392f9f761e190b38f863"
+        ],
+        "tool": [
+          "anomalyco/opencode"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-14_churn-react_react_ef27ae9f.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-14",
+      "title": "Nightly Churn Proposal: `dyn_react_react`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "ef27ae9f67a4385f7080ce0323db597d5a4d899706f8e60480d2e33e401c9caf"
+        ],
+        "tool": [
+          "react/react"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-15_churn-firecrawl_firecrawl_da93c545.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-15",
+      "title": "Nightly Churn Proposal: `dyn_firecrawl_firecrawl`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "da93c5451b4e701b52533e2345db4d25b4ace451d7b0df422f22de87c3ada01d"
+        ],
+        "tool": [
+          "firecrawl/firecrawl"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-15_churn-yt_dlp_yt_dlp_3398265b.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-15",
+      "title": "Nightly Churn Proposal: `dyn_yt_dlp_yt_dlp`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "3398265b99477a86b8fb72429b3492e4c39919fcbbef9c26c5e635870db43fde"
+        ],
+        "tool": [
+          "yt-dlp/yt-dlp"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-16_churn-dietrichgebert_ponytail_8bd87fdb.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-16",
+      "title": "Nightly Churn Proposal: `dyn_dietrichgebert_ponytail`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "8bd87fdb9583c5b052c0ba9e7f40157b8c9e23a43ab453ab999c123863a804db"
+        ],
+        "tool": [
+          "dietrichgebert/ponytail"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-16_churn-n8n_io_n8n_0af18ee2.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-16",
+      "title": "Nightly Churn Proposal: `dyn_n8n_io_n8n`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "0af18ee2ff6df42bf5f20f708820df4b158569bfba7fc85fbfa5033592ac8df9"
+        ],
+        "tool": [
+          "n8n-io/n8n"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-17_churn-tensorflow_tensorflow_0e643946.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-17",
+      "title": "Nightly Churn Proposal: `dyn_tensorflow_tensorflow`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "0e643946864514890dd465404eaa339b486872aa205a064ce21fdbb3ddc20e95"
+        ],
+        "tool": [
+          "tensorflow/tensorflow"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-17_churn-thealgorithms_python_0822c6b3.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-17",
+      "title": "Nightly Churn Proposal: `dyn_thealgorithms_python`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "0822c6b39253566f19833ca5dc9d5319790764c6670baffe3ab75dc541d3460f"
+        ],
+        "tool": [
+          "thealgorithms/python"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-18_churn-anthropics_skills_c4cc7016.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-18",
+      "title": "Nightly Churn Proposal: `dyn_anthropics_skills`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "c4cc7016bf165748f38ce415734b7d7411c9962d488fc14a1c5d352ae4f1a0d0"
+        ],
+        "tool": [
+          "anthropics/skills"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-18_churn-microsoft_vscode_6f929862.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-18",
+      "title": "Nightly Churn Proposal: `dyn_microsoft_vscode`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "6f9298627944bae84b74da55df1a0687b0bd9ef3d9b3c61fbe9078415cf53b91"
+        ],
+        "tool": [
+          "microsoft/vscode"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-19_churn-ollama_ollama_72cdebb0.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-19",
+      "title": "Nightly Churn Proposal: `dyn_ollama_ollama`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "72cdebb025f1ddfb459df0e5fb36c8d0732573d9b1f5509f9a7a119c3dafcaf5"
+        ],
+        "tool": [
+          "ollama/ollama"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-19_churn-ultraworkers_claw_code_ac7656d3.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-19",
+      "title": "Nightly Churn Proposal: `dyn_ultraworkers_claw_code`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "ac7656d34b69be51c1fb976c3f0df250b3b85ddd5f0c6614c52480495fc1d1b1"
+        ],
+        "tool": [
+          "ultraworkers/claw-code"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-20_churn-microsoft_markitdown_a8a95cad.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-20",
+      "title": "Nightly Churn Proposal: `dyn_microsoft_markitdown`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "a8a95cad57b85dad07d89a7184e63c4a4eb6e46e9e68ec3e8e41029c11a44f1f"
+        ],
+        "tool": [
+          "microsoft/markitdown"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-20_churn-significant_gravitas_autogpt_c40caa47.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-20",
+      "title": "Nightly Churn Proposal: `dyn_significant_gravitas_autogpt`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "c40caa47df4d6b4f6af624aafae80beafb3842da5be4a9cff54fa764ae7cbdc3"
+        ],
+        "tool": [
+          "significant-gravitas/autogpt"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-21_churn-flutter_flutter_1fe37277.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-21",
+      "title": "Nightly Churn Proposal: `dyn_flutter_flutter`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "1fe3727762ddb4fec5a337fe872dcaf65c4915d297fc98e85048a05764125300"
+        ],
+        "tool": [
+          "flutter/flutter"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-21_churn-ohmyzsh_ohmyzsh_065fd25b.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-21",
+      "title": "Nightly Churn Proposal: `dyn_ohmyzsh_ohmyzsh`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "065fd25b956ea8905d758cc1f5cd8624a500378b954dfc0c8ff60aa88c89814f"
+        ],
+        "tool": [
+          "ohmyzsh/ohmyzsh"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-22_churn-f_prompts_chat_d8a79499.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-22",
+      "title": "Nightly Churn Proposal: `dyn_f_prompts_chat`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "d8a79499e825b60a9af9ff05635dade625d111f57794387c058794928ec051f5"
+        ],
+        "tool": [
+          "f/prompts.chat"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-22_churn-ossu_computer_science_047a787a.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-22",
+      "title": "Nightly Churn Proposal: `dyn_ossu_computer_science`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "047a787a29f8ab407ee2ad0a3a42450719ea6c3f9c2e62479b196323d7d4b239"
+        ],
+        "tool": [
+          "ossu/computer-science"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-23_churn-521xueweihan_hellogithub_1e972d4a.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-23",
+      "title": "Nightly Churn Proposal: `dyn_521xueweihan_hellogithub`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "1e972d4a2c629dc1b90fa2029ac8a88d58962de68317b5603290d16d4418c823"
+        ],
+        "tool": [
+          "521xueweihan/hellogithub"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-23_churn-github_gitignore_b7497604.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-23",
+      "title": "Nightly Churn Proposal: `dyn_github_gitignore`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "b7497604159d44de55eef1fa360399b002efa34cbdf903afcda361303b353b89"
+        ],
+        "tool": [
+          "github/gitignore"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-24_churn-cyc2018_cs_notes_4828c025.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-24",
+      "title": "Nightly Churn Proposal: `dyn_cyc2018_cs_notes`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "4828c025bdfb81446e30c4777a9eed4be11ac0ce97cbfc40ce37941101ff91ff"
+        ],
+        "tool": [
+          "cyc2018/cs-notes"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-24_churn-massgravel_microsoft_activation_scripts_771f6197.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-24",
+      "title": "Nightly Churn Proposal: `dyn_massgravel_microsoft_activation_scripts`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "771f6197bdeefdbcbba5cf3e97b57bbc5835a3db495e43a98448aa6797e624a9"
+        ],
+        "tool": [
+          "massgravel/microsoft-activation-scripts"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-25_churn-getify_you_dont_know_js_47f33e6c.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-25",
+      "title": "Nightly Churn Proposal: `dyn_getify_you_dont_know_js`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "47f33e6c07eff04f0a1dfb59cbfaa525bebf0777f9cc5b93f8e13e845b5beb64"
+        ],
+        "tool": [
+          "getify/you-dont-know-js"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-25_churn-sindresorhus_awesome_f6288fd5.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-25",
+      "title": "Nightly Churn Proposal: `dyn_sindresorhus_awesome`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "f6288fd59ec7645f7e352bc649ef089455264ceb60a524b6902175dbe1b93803"
+        ],
+        "tool": [
+          "sindresorhus/awesome"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-26_churn-digitalplatdev_freedomain_b38bd3c3.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-26",
+      "title": "Nightly Churn Proposal: `dyn_digitalplatdev_freedomain`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "b38bd3c314a6d7b2b60658a4ddd94edcee7eebc7d108eb90519ee035bb6d4fc9"
+        ],
+        "tool": [
+          "digitalplatdev/freedomain"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-26_churn-jackfrued_python_100_days_7ede190f.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-26",
+      "title": "Nightly Churn Proposal: `dyn_jackfrued_python_100_days`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "7ede190f88dc0b80547406ea4e5d7d5f584253221e1d95013b91a100206fad58"
+        ],
+        "tool": [
+          "jackfrued/python-100-days"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-27_churn-multica_ai_andrej_karpathy_skills_96a3d28b.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-27",
+      "title": "Nightly Churn Proposal: `dyn_multica_ai_andrej_karpathy_skills`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "96a3d28bee2fca5557fa72d23f5baac07ebe5ba2cb313b879619c5a7311535a5"
+        ],
+        "tool": [
+          "multica-ai/andrej-karpathy-skills"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-27_churn-trekhleb_javascript_algorithms_005eac7c.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-27",
+      "title": "Nightly Churn Proposal: `dyn_trekhleb_javascript_algorithms`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "005eac7ca2d146f7570baf87bfd640ea50fcfc0a50fd3816683011e2ee86665a"
+        ],
+        "tool": [
+          "trekhleb/javascript-algorithms"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-28_churn-996icu_996_icu_2a6ffbb2.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-28",
+      "title": "Nightly Churn Proposal: `dyn_996icu_996_icu`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "2a6ffbb2f22e3837de5dc7b1106870a2ee24018ce61540b6c7d855e2baafd1a9"
+        ],
+        "tool": [
+          "996icu/996.icu"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-28_churn-trimstray_the_book_of_secret_knowledge_68da0625.md",
+      "corpus": "madlabs",
+      "kind": "churn",
+      "date": "2026-12-28",
+      "title": "Nightly Churn Proposal: `dyn_trimstray_the_book_of_secret_knowledge`",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "68da0625377482533ae88183fb2a46a3b36e5a5c91061626c0e4a061844766c6"
+        ],
+        "tool": [
+          "trimstray/the-book-of-secret-knowledge"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/2026-12-28_operational-guard_pkg-vet-gate_68cb9585.md",
+      "corpus": "madlabs",
+      "kind": "operational-guard",
+      "date": "2026-12-28",
+      "title": "Operational Guard: PKG VET GATE \u2014 vet every pkg before any console transfer",
+      "flags": [
+        "no_admission",
+        "no_production_route",
+        "no_promotion",
+        "source_spool_mutated"
+      ],
+      "entities": {
+        "node": [
+          "ATLAS",
+          "HERMES"
+        ],
+        "sha256": [
+          "093804fbb9f394f5fcd458bc7ad1ea855ef5a69b53749536126acbe87ee59e70"
+        ],
+        "commit": [
+          "52fb097"
+        ],
+        "pkgid": [
+          "IV0000-MKWV00005_00-MKWVKPROBE000005",
+          "eboot.bin",
+          "goldhen",
+          "iv0000-mkwv00005_00-mkwvkprobe000005.pkg",
+          "openorbis"
+        ],
+        "errcode": [
+          "CE-34878-0"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/intake/madlabs_intake_mkwv_crash.md",
+      "corpus": "madlabs",
+      "kind": "intake-correlation",
+      "date": null,
+      "title": "PS4 MKWV probe crash packet \u2014 2026-12-27 (for REA churn / GoldHEN teardown correlation)",
+      "flags": [],
+      "entities": {
+        "program": [
+          "REA"
+        ],
+        "node": [
+          "ATLAS"
+        ],
+        "pkgid": [
+          "8081/pkg/mkwvkprobe.pkg",
+          "IV0000-MKWV00001_00-MKWVKPROBE000000",
+          "create-fself",
+          "create-gp4",
+          "goldhen",
+          "oo_ps4_toolchain",
+          "openorbis",
+          "pkgtool.core"
+        ],
+        "errcode": [
+          "CE-30008-1",
+          "SCE-30008-1"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/.md_link_cache/churn_queue.json",
+      "corpus": "madlabs",
+      "kind": "churn-queue",
+      "date": null,
+      "title": "churn_queue.json",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "005eac7ca2d146f7570baf87bfd640ea50fcfc0a50fd3816683011e2ee86665a",
+          "047a787a29f8ab407ee2ad0a3a42450719ea6c3f9c2e62479b196323d7d4b239",
+          "065fd25b956ea8905d758cc1f5cd8624a500378b954dfc0c8ff60aa88c89814f",
+          "0822c6b39253566f19833ca5dc9d5319790764c6670baffe3ab75dc541d3460f",
+          "0af18ee2ff6df42bf5f20f708820df4b158569bfba7fc85fbfa5033592ac8df9",
+          "0e643946864514890dd465404eaa339b486872aa205a064ce21fdbb3ddc20e95",
+          "1e972d4a2c629dc1b90fa2029ac8a88d58962de68317b5603290d16d4418c823",
+          "1fe3727762ddb4fec5a337fe872dcaf65c4915d297fc98e85048a05764125300",
+          "2a6ffbb2f22e3837de5dc7b1106870a2ee24018ce61540b6c7d855e2baafd1a9",
+          "3398265b99477a86b8fb72429b3492e4c39919fcbbef9c26c5e635870db43fde",
+          "3490d6e4980187344ba678c8477a3fb4983e9fd747118c4c71c372a792c10f30",
+          "38e9c570243a8390b6f3362422997cc98630d510fc8e89564a434ecbbe87664f",
+          "42a7e98412f7fae12fac2312ed9b51c60e29db571e7a9c910dcc01f1a4b273c1",
+          "47f33e6c07eff04f0a1dfb59cbfaa525bebf0777f9cc5b93f8e13e845b5beb64",
+          "4828c025bdfb81446e30c4777a9eed4be11ac0ce97cbfc40ce37941101ff91ff",
+          "58c547f0b5f4a0a3af435cddf6c7a2cafd4fd76a3ccc555572c1e14198cb71ce",
+          "68da0625377482533ae88183fb2a46a3b36e5a5c91061626c0e4a061844766c6",
+          "6f9298627944bae84b74da55df1a0687b0bd9ef3d9b3c61fbe9078415cf53b91",
+          "6fc5248dadb16896412b63a0a874b2100e09528d02556fdeb97c7d1c87618428",
+          "72cdebb025f1ddfb459df0e5fb36c8d0732573d9b1f5509f9a7a119c3dafcaf5",
+          "771f6197bdeefdbcbba5cf3e97b57bbc5835a3db495e43a98448aa6797e624a9",
+          "7ede190f88dc0b80547406ea4e5d7d5f584253221e1d95013b91a100206fad58",
+          "8bd87fdb9583c5b052c0ba9e7f40157b8c9e23a43ab453ab999c123863a804db",
+          "96a3d28bee2fca5557fa72d23f5baac07ebe5ba2cb313b879619c5a7311535a5",
+          "a8a95cad57b85dad07d89a7184e63c4a4eb6e46e9e68ec3e8e41029c11a44f1f",
+          "ac7656d34b69be51c1fb976c3f0df250b3b85ddd5f0c6614c52480495fc1d1b1",
+          "b38bd3c314a6d7b2b60658a4ddd94edcee7eebc7d108eb90519ee035bb6d4fc9",
+          "b5bea600bd45e23353e25b4e126b32c7ad064e968d12753b27144cceb79a345b",
+          "b7497604159d44de55eef1fa360399b002efa34cbdf903afcda361303b353b89",
+          "bef1f401839f9c5ede7782bcdd156d4607981b3f27d4392f9f761e190b38f863",
+          "c40caa47df4d6b4f6af624aafae80beafb3842da5be4a9cff54fa764ae7cbdc3",
+          "c4cc7016bf165748f38ce415734b7d7411c9962d488fc14a1c5d352ae4f1a0d0",
+          "c9e874e4b4f010d12c3c5f4f99b9e5252d0c1338c170ce5a80399ab8ce9dbb36",
+          "d31c072e1e039016abf51d6115871046bd19895bde2f6d7cb1b6dd5bf432cb44",
+          "d8a79499e825b60a9af9ff05635dade625d111f57794387c058794928ec051f5",
+          "da93c5451b4e701b52533e2345db4d25b4ace451d7b0df422f22de87c3ada01d",
+          "ef27ae9f67a4385f7080ce0323db597d5a4d899706f8e60480d2e33e401c9caf",
+          "f3682ca585c70fcd27458e4a64083ffe546469f101281d38e6fff56df93ab296",
+          "f42359a79159ecf6c6eeab1386aae363cd1531f031e50f1b9dc97d32ceba29da",
+          "f6288fd59ec7645f7e352bc649ef089455264ceb60a524b6902175dbe1b93803"
+        ],
+        "tool": [
+          "521xueweihan/hellogithub",
+          "996icu/996.icu",
+          "affaan-m/ecc",
+          "anomalyco/opencode",
+          "anthropics/skills",
+          "cyc2018/cs-notes",
+          "deepseek-ai/deepseek-harness",
+          "dietrichgebert/ponytail",
+          "digitalplatdev/freedomain",
+          "f/prompts.chat",
+          "firecrawl/firecrawl",
+          "flutter/flutter",
+          "freecodecamp/freecodecamp",
+          "getify/you-dont-know-js",
+          "github/gitignore",
+          "jackfrued/python-100-days",
+          "massgravel/microsoft-activation-scripts",
+          "mattpocock/skills",
+          "microsoft/markitdown",
+          "microsoft/vscode",
+          "morluto/rea",
+          "multica-ai/andrej-karpathy-skills",
+          "n8n-io/n8n",
+          "nousresearch/hermes-agent",
+          "obra/superpowers",
+          "ohmyzsh/ohmyzsh",
+          "ollama/ollama",
+          "openclaw/openclaw",
+          "openclaw/openclaw.git",
+          "ossu/computer-science",
+          "react/react",
+          "significant-gravitas/autogpt",
+          "sindresorhus/awesome",
+          "tensorflow/tensorflow",
+          "thealgorithms/python",
+          "torvalds/linux",
+          "trekhleb/javascript-algorithms",
+          "trimstray/the-book-of-secret-knowledge",
+          "ultraworkers/claw-code",
+          "yt-dlp/yt-dlp"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-18-hermes-cos-compaction-routing.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-18",
+      "title": "ADR: Hermes COS Compaction Routing & Single-Slot Timeout Fix",
+      "flags": [],
+      "entities": {
+        "node": [
+          "TALOS"
+        ],
+        "commit": [
+          "364f6582025"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-20-mados-nuggets-v2.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-20",
+      "title": "mados Workshop \u2014 Nugget-Ingest Contract (v2 draft)",
+      "flags": [
+        "no_admission",
+        "no_production_route",
+        "no_promotion",
+        "source_spool_mutated"
+      ],
+      "entities": {
+        "program": [
+          "MADOS",
+          "MAD_LABS"
+        ],
+        "node": [
+          "ATHENA",
+          "ATLAS",
+          "HERMES"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-26-federation-graph-twin-lanes.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-26",
+      "title": "Federation Knowledge Graph deploy + Garlic-FT twin lanes opened",
+      "flags": [],
+      "entities": {
+        "node": [
+          "ATHENA",
+          "ATLAS",
+          "TALOS"
+        ],
+        "commit": [
+          "bfc0846e",
+          "c10cc44",
+          "e4e6db9"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-27-federation-hardening-and-vision.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-27",
+      "title": "Federation Hardening And Vision",
+      "flags": [],
+      "entities": {
+        "node": [
+          "ATHENA",
+          "ATLAS",
+          "ENOCH-1",
+          "HADES",
+          "HERMES",
+          "TALOS"
+        ],
+        "commit": [
+          "7ea2e69",
+          "b1a82259702816a5"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-pkg-vet-gate-start-point.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-28",
+      "title": "2026-12-28 \u2014 Gate violation logged: FPKG shipped to console without sandbox vetting",
+      "flags": [],
+      "entities": {
+        "node": [
+          "ATLAS"
+        ],
+        "sha256": [
+          "093804fbb9f394f5fcd458bc7ad1ea855ef5a69b53749536126acbe87ee59e70"
+        ],
+        "commit": [
+          "20161020",
+          "4d5c4eff"
+        ],
+        "pkgid": [
+          "IV0000-MKWV00005_00-MKWVKPROBE000005",
+          "app.pkg",
+          "eboot.bin",
+          "iv0000-mkwv00005_00-mkwvkprobe000005.pkg",
+          "liborbispkg",
+          "openorbis",
+          "pkgtool.core",
+          "user/app/mkwv00005/app.pkg"
+        ],
+        "errcode": [
+          "CE-34878-0"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-dbgbuild-attribution.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-28",
+      "title": "PS4: attribution corrected \u2014 the 13:36Z crash trace IS our `elfldr-3138829-dbg.elf`; two launchers (USB vs GoldHEN-local) with `/data/payloads/` declared canonical; new fault signature is loader-side at the socksrv spawn",
+      "flags": [],
+      "entities": {
+        "node": [
+          "ATLAS"
+        ],
+        "sha256": [
+          "4dd810f0ae934d015eed88fff3b72cafb0c10e3fff82e3ee3d8619d7194a210d"
+        ],
+        "commit": [
+          "11616a55",
+          "14008001",
+          "3138829",
+          "4a01c236",
+          "790b232",
+          "90a06cf",
+          "dcce7db3",
+          "e584b416",
+          "ffffffff9dcdc000"
+        ],
+        "pkgid": [
+          "elfldr",
+          "elfldr-3138829",
+          "elfldr-3138829-dbg",
+          "elfldr-fix2",
+          "elfldr-nxg",
+          "elfldr_spawn",
+          "goldhen"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-elfldr2-loader-regression.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-28",
+      "title": "PS4 MKW probe \u2014 elfldr2 loader regression + syscall-lineage correction (corrective)",
+      "flags": [],
+      "entities": {
+        "node": [
+          "TALOS"
+        ],
+        "sha256": [
+          "537695ee348fb1b7806371d0bec817cb870bc2b223721e08bb6934f35e800441",
+          "821032dd2b459a1d2dff5a79ded53e4f35c77373899a4b92588a4be52ace46ce",
+          "889f2e9d18a6988a05e6d37231bf4407823967525814f0dd5dab956f99ea5ea1",
+          "94b7aad9d1d7bec1d9eebf945f7977c1f6b29d377f20f2b8184e96d04f536019",
+          "c13b3a076b381d5ef447d37301efcf4de580ab0e6fd2d369f38cdd961210665f",
+          "dcce7db3658d1591a38399b4ce9ba25281985db546f2c968148f80b6397dc281"
+        ],
+        "commit": [
+          "20261227212041",
+          "4170c9ae",
+          "ccf3defe",
+          "dc13af04"
+        ],
+        "pkgid": [
+          "create-fself",
+          "elfldr",
+          "elfldr-nxg",
+          "elfldr1",
+          "elfldr2",
+          "elfldr2-loader-regression"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-entry-math-exonerated.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-28",
+      "title": "PS4: loader entry math exonerated (theory B) \u2014 payload entry page is present but non-executable; static-relink shortcut is dead",
+      "flags": [],
+      "entities": {
+        "node": [
+          "ATLAS"
+        ],
+        "commit": [
+          "78435e86",
+          "827f5b9",
+          "e74ad718"
+        ],
+        "pkgid": [
+          "elfldr",
+          "openorbis"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-etdyn-entry-segv-ladder.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-28",
+      "title": "PS4: every ET_DYN payload SEGVs at the loader-set entry \u2014 Mesa/libc/init_array/BSS all exonerated",
+      "flags": [],
+      "entities": {
+        "node": [
+          "ATLAS"
+        ],
+        "commit": [
+          "16099108734b",
+          "270535365310",
+          "5c1258b1447c",
+          "736b61ea",
+          "7c9bd6cf2fac",
+          "b8e0aeb29941",
+          "ba0a9dfc2ffb",
+          "d1bf3da7c912",
+          "dcce7db3",
+          "ddb744f",
+          "e54dc16dc3af"
+        ],
+        "pkgid": [
+          "elfldr",
+          "elfldr-nxg",
+          "openorbis"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-fpkg-pivot.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-28",
+      "title": "2026-12-28 \u2014 PS4 ET_DYN execution: loader work closed, FPKG lane opened",
+      "flags": [],
+      "entities": {
+        "node": [
+          "ATLAS"
+        ],
+        "sha256": [
+          "093804fbb9f394f5fcd458bc7ad1ea855ef5a69b53749536126acbe87ee59e70",
+          "33eab0b2c2b720eec3d35f05fa32379dd403772c9877e1db65929f476720b05d",
+          "459c871047466d6058785a17e5ccbcd51586e2ca2d0e33366a16f250c970cc89",
+          "653174e265d20828c1bbaa500354a479d44f66099787287404b3d1a003aa5a4d",
+          "dcce7db3658d1591a38399b4ce9ba25281985db546f2c968148f80b6397dc281",
+          "fc9528371ad218ddc0cb4331a3a0515af9356bb63fff1b5963909b5879459e81"
+        ],
+        "commit": [
+          "20161020",
+          "3138829"
+        ],
+        "pkgid": [
+          "8081/pkg/mkwvkprobe5-pg.pkg",
+          "IV0000-MKWV00005_00-MKWVKPROBE000005",
+          "eboot.bin",
+          "elfldr",
+          "elfldr-fix8",
+          "elfldr-fix9",
+          "elfldr_spawn",
+          "goldhen",
+          "liborbispkg",
+          "mkwvkprobe4b.pkg",
+          "mnt/usb0/pkgs/iv0000-mkwv00005_00-mkwvkprobe000005.pkg",
+          "pkgserve/pkg/mkwvkprobe5-pg.pkg",
+          "pkgtool.core"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-launchpath-correction.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-28",
+      "title": "PS4: launch-path correction \u2014 PayLoader LaunchPad reads the USB stick (`/mnt/usb0/PAYLOADS/`), not `/data/payloads/`; the 12:52Z/13:09Z crash traces are NOT from the rebuilt loaders",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "11616a5550e90a633fbd8d5630a6b2c8b5a4e7fd8a2bc4d32108d02937e4efe9",
+          "4a01c236fed1b26db9c8b1b8c16c79803bf2ed1e7c821290b26b6f0992b4239b",
+          "4dd810f0ae934d015eed88fff3b72cafb0c10e3fff82e3ee3d8619d7194a210d"
+        ],
+        "commit": [
+          "3138829",
+          "dcce7db3658d"
+        ],
+        "pkgid": [
+          "elfldr",
+          "elfldr-3138829",
+          "elfldr-3138829-dbg",
+          "elfldr-fix1",
+          "elfldr_spawn"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-loader-restore-outcome.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-28",
+      "title": "PS4 MKW probe \u2014 loader-restore outcome + b19.3 boot-lane correction (corrective)",
+      "flags": [],
+      "entities": {
+        "node": [
+          "ATHENA",
+          "ATLAS",
+          "TALOS"
+        ],
+        "sha256": [
+          "736b61ea4ee6575c2147fa33248ef154433496634a3e090f9a7714157d319e90",
+          "dcce7db3658d1591a38399b4ce9ba25281985db546f2c968148f80b6397dc281"
+        ],
+        "commit": [
+          "889f2e9d",
+          "94b7aad9",
+          "ffac108c"
+        ],
+        "pkgid": [
+          "create-fself",
+          "elfldr",
+          "elfldr2",
+          "elfldr2-loader-regression",
+          "goldhen"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-mkw-canary-verdict.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-28",
+      "title": "PS4 MKW pipeline verdict \u2014 the loader is clean, the payload was the problem",
+      "flags": [],
+      "entities": {
+        "node": [
+          "ATLAS"
+        ],
+        "commit": [
+          "6bd3a057d517",
+          "f8302cb7"
+        ],
+        "pkgid": [
+          "elfldr",
+          "goldhen",
+          "openorbis"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-pageflag-rootcause.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-28",
+      "title": "PS4: ROOT CAUSE \u2014 pre-fix `elfldr` mprotect loop strips X from pages shared by code and data; the console is running a pre-fix loader",
+      "flags": [],
+      "entities": {
+        "node": [
+          "ATLAS"
+        ],
+        "commit": [
+          "3138829",
+          "790b232",
+          "7c9bd6cf",
+          "dcce7db3",
+          "e54dc16d"
+        ],
+        "pkgid": [
+          "elfldr",
+          "elfldr-nxg",
+          "elfldr_page_prot"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-probe-death-stage-correction.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-28",
+      "title": "PS4 probe death stage \u2014 correction of the \"early-stage\" reading (addendum)",
+      "flags": [],
+      "entities": {
+        "commit": [
+          "94b7aad9",
+          "dcce7db3"
+        ],
+        "pkgid": [
+          "elfldr",
+          "elfldr_spawn"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-rfork-kernel-semantics.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-28",
+      "title": "PS4: rfork correction \u2014 the shim's plant slot was self-consistent; the actual defect is that the PS4 (FreeBSD-9 lineage) `sys_rfork` ignores the stack argument, so the child returns on the parent's stack and falls into the parent's spawn flow",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "39532ea1310ac515f4a1e5350f03e048df48d70b478d9228bb3e84159fb080f5",
+          "aa64c5fca568ec12811a6db4385ddf061ba1ba9ba36edd97d7741255d4b8fab4"
+        ],
+        "commit": [
+          "20261228"
+        ],
+        "pkgid": [
+          "elfldr-fix3",
+          "elfldr-fix4",
+          "elfldr2-build"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-rfork-shim-rootcause.md",
+      "corpus": "vault",
+      "kind": "worm-decision",
+      "date": "2026-12-28",
+      "title": "PS4: ROOT CAUSE of the loader's own SIGSEGV at spawn \u2014 fleet-vendored `rfork_thread` shim plants the child trampoline at the wrong slot; `acmgr` pattern failure confirmed a red herring; runtime image base is 0x4000",
+      "flags": [],
+      "entities": {
+        "sha256": [
+          "11616a5550e90a633fbd8d5630a6b2c8b5a4e7fd8a2bc4d32108d02937e4efe9",
+          "4dd810f0ae934d015eed88fff3b72cafb0c10e3fff82e3ee3d8619d7194a210d",
+          "dcce7db3658d1591a38399b4ce9ba25281985db546f2c968148f80b6397dc281"
+        ],
+        "commit": [
+          "20261228",
+          "3138829",
+          "ffffffff9dcdc000",
+          "ffffffff9e08f830"
+        ],
+        "pkgid": [
+          "elfldr",
+          "elfldr-3138829",
+          "elfldr-3138829-dbg",
+          "elfldr-fix3",
+          "elfldr2-build",
+          "elfldr_load",
+          "elfldr_raise_privileges",
+          "elfldr_rfork_entry",
+          "elfldr_spawn"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/02-command/output/antigravity-icm-onboarding.md",
+      "corpus": "vault",
+      "kind": "command-output",
+      "date": null,
+      "title": "Antigravity onboarded to The Federation ICM (2026-12-22)",
+      "flags": [],
+      "entities": {
+        "program": [
+          "BS7671",
+          "REA"
+        ],
+        "node": [
+          "ATHENA",
+          "ENOCH-1"
+        ],
+        "commit": [
+          "025e9bae"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/02-command/output/gaze-mobile-console.md",
+      "corpus": "vault",
+      "kind": "command-output",
+      "date": null,
+      "title": "Gaze Mobile Console",
+      "flags": [],
+      "entities": {
+        "node": [
+          "ATHENA",
+          "ATLAS",
+          "HADES",
+          "TALOS"
+        ],
+        "tool": [
+          "bilawalsidhu/gods-eye-view",
+          "mvanhorn/last30days-skill"
+        ]
+      }
+    },
+    {
+      "path": "/Users/dadhoosband/Documents/the-federation/03-operations/CONTEXT.md",
+      "corpus": "vault",
+      "kind": "icm-context",
+      "date": null,
+      "title": "03-operations \u2014 Execution Pipelines",
+      "flags": [],
+      "entities": {}
+    }
+  ],
+  "edges": [
+    {
+      "source": "/Users/dadhoosband/.md_link_cache/intake/2026-12-28_operational-guard_pkg-vet-gate_68cb9585.md",
+      "target": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-pkg-vet-gate-start-point.md",
+      "score": 22.0,
+      "shared": {
+        "sha256": [
+          "093804fbb9f394f5fcd458bc7ad1ea855ef5a69b53749536126acbe87ee59e70"
+        ],
+        "pkgid": [
+          "IV0000-MKWV00005_00-MKWVKPROBE000005",
+          "eboot.bin",
+          "iv0000-mkwv00005_00-mkwvkprobe000005.pkg",
+          "openorbis"
+        ],
+        "errcode": [
+          "CE-34878-0"
+        ],
+        "node": [
+          "ATLAS"
+        ]
+      },
+      "bonuses": {
+        "date<=14d": 2.0
+      }
+    },
+    {
+      "source": "/Users/dadhoosband/.md_link_cache/intake/2026-12-28_operational-guard_pkg-vet-gate_68cb9585.md",
+      "target": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-fpkg-pivot.md",
+      "score": 16.0,
+      "shared": {
+        "sha256": [
+          "093804fbb9f394f5fcd458bc7ad1ea855ef5a69b53749536126acbe87ee59e70"
+        ],
+        "pkgid": [
+          "IV0000-MKWV00005_00-MKWVKPROBE000005",
+          "eboot.bin",
+          "goldhen"
+        ],
+        "node": [
+          "ATLAS"
+        ]
+      },
+      "bonuses": {
+        "date<=14d": 2.0
+      }
+    },
+    {
+      "source": "/Users/dadhoosband/.md_link_cache/intake/2026-12-28_operational-guard_pkg-vet-gate_68cb9585.md",
+      "target": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-mkw-canary-verdict.md",
+      "score": 9.0,
+      "shared": {
+        "pkgid": [
+          "goldhen",
+          "openorbis"
+        ],
+        "node": [
+          "ATLAS"
+        ]
+      },
+      "bonuses": {
+        "date<=14d": 2.0
+      }
+    },
+    {
+      "source": "/Users/dadhoosband/.md_link_cache/intake/madlabs_intake_mkwv_crash.md",
+      "target": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-pkg-vet-gate-start-point.md",
+      "score": 7.0,
+      "shared": {
+        "pkgid": [
+          "openorbis",
+          "pkgtool.core"
+        ],
+        "node": [
+          "ATLAS"
+        ]
+      },
+      "bonuses": {}
+    },
+    {
+      "source": "/Users/dadhoosband/.md_link_cache/intake/madlabs_intake_mkwv_crash.md",
+      "target": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-fpkg-pivot.md",
+      "score": 7.0,
+      "shared": {
+        "pkgid": [
+          "goldhen",
+          "pkgtool.core"
+        ],
+        "node": [
+          "ATLAS"
+        ]
+      },
+      "bonuses": {}
+    },
+    {
+      "source": "/Users/dadhoosband/.md_link_cache/intake/madlabs_intake_mkwv_crash.md",
+      "target": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-loader-restore-outcome.md",
+      "score": 7.0,
+      "shared": {
+        "pkgid": [
+          "create-fself",
+          "goldhen"
+        ],
+        "node": [
+          "ATLAS"
+        ]
+      },
+      "bonuses": {}
+    },
+    {
+      "source": "/Users/dadhoosband/.md_link_cache/intake/madlabs_intake_mkwv_crash.md",
+      "target": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-mkw-canary-verdict.md",
+      "score": 7.0,
+      "shared": {
+        "pkgid": [
+          "goldhen",
+          "openorbis"
+        ],
+        "node": [
+          "ATLAS"
+        ]
+      },
+      "bonuses": {}
+    },
+    {
+      "source": "/Users/dadhoosband/.md_link_cache/intake/2026-12-28_operational-guard_pkg-vet-gate_68cb9585.md",
+      "target": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-dbgbuild-attribution.md",
+      "score": 6.0,
+      "shared": {
+        "pkgid": [
+          "goldhen"
+        ],
+        "node": [
+          "ATLAS"
+        ]
+      },
+      "bonuses": {
+        "date<=14d": 2.0
+      }
+    },
+    {
+      "source": "/Users/dadhoosband/.md_link_cache/intake/2026-12-28_operational-guard_pkg-vet-gate_68cb9585.md",
+      "target": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-entry-math-exonerated.md",
+      "score": 6.0,
+      "shared": {
+        "pkgid": [
+          "openorbis"
+        ],
+        "node": [
+          "ATLAS"
+        ]
+      },
+      "bonuses": {
+        "date<=14d": 2.0
+      }
+    },
+    {
+      "source": "/Users/dadhoosband/.md_link_cache/intake/2026-12-28_operational-guard_pkg-vet-gate_68cb9585.md",
+      "target": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-etdyn-entry-segv-ladder.md",
+      "score": 6.0,
+      "shared": {
+        "pkgid": [
+          "openorbis"
+        ],
+        "node": [
+          "ATLAS"
+        ]
+      },
+      "bonuses": {
+        "date<=14d": 2.0
+      }
+    },
+    {
+      "source": "/Users/dadhoosband/.md_link_cache/intake/madlabs_intake_mkwv_crash.md",
+      "target": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-dbgbuild-attribution.md",
+      "score": 4.0,
+      "shared": {
+        "pkgid": [
+          "goldhen"
+        ],
+        "node": [
+          "ATLAS"
+        ]
+      },
+      "bonuses": {}
+    },
+    {
+      "source": "/Users/dadhoosband/.md_link_cache/intake/madlabs_intake_mkwv_crash.md",
+      "target": "/Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-entry-math-exonerated.md",
+      "score": 4.0,
+      "shared": {
+        "pkgid": [
+          "openorbis"
+        ],
+        "node": [
+          "ATLAS"
+        ]
+      },
+      "bonuses": {}
+    }
+  ]
+}

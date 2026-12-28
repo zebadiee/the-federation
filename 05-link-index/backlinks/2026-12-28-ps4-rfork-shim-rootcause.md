@@ -1,0 +1,5 @@
+# Backlinks: /Users/dadhoosband/Documents/the-federation/04-worm-ledger/decisions/2026-12-28-ps4-rfork-shim-rootcause.md
+
+Sidecar file — the note itself is untouched. Links below were scored by `md_link.py` (see `05-link-index/links.json`).
+
+- (no cross-corpus edges above threshold)
