@@ -1,3 +1,10 @@
+---
+branch: 04-worm-ledger
+role: worm-record
+worm: true
+status: locked
+date: '2026-12-28'
+---
 # 2026-12-28 — Signed eboot executed offline (Unicorn sandbox); syscall-number defect caught; pkgs re-staged
 
 All evidence below is from real runs on ATLAS (`~/mkw-ps4/`, `~/mkw-ps4/sandbox_exec/`), zero TV actions
