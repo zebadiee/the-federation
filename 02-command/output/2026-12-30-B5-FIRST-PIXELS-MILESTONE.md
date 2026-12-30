@@ -19,7 +19,7 @@ END
 ```
 Full ladder green: gamefn match=1 → GNM (h=42, valid) → vk_instance=0 → physdevs=1 (AMD Liverpool RADV BONAIRE) → device rc=0 → **vo_open real handle** (GPUScreen recipe: no AttributedLibs + sysmod preload + plain sceVideoOutOpen — EEXIST eliminated) → 2 MiB-aligned images → swapchain rc=0 → GPU submit completed → **GPU-side flip** → present rc=0 → app parks.
 
-v47 interim (same file naming) faulted rip=0 after vo_open (register-path NULL through stubs) — fixed in v48 (swapchain/register wired to bound stubs).
+v47 interim (same file naming) faulted rip=0 at CreateSwapchain+0x30b: `vkGetPhysicalDeviceMemoryProperties` NULL via device-dispatch (gdpa) — fixed in v48 by resolving via vk_icdGetInstanceProcAddr.
 
 ## Verdict
 **B5 = PROVEN end-to-end: engine → Mesa/RADV → GNM → VideoOut → TV pixels, zero-press, on retail FW14.00 homebrew.** The MKW-on-PS4 question is now an engineering roadmap, not a possibility question.
@@ -27,5 +27,5 @@ v47 interim (same file naming) faulted rip=0 after vo_open (register-path NULL t
 ## Ladder complete: B1 ✓ B2 ✓ B3 ✓ B5 ✓ — next phase (phase-2):
 1. Menu/game render loop (multi-flip pacing via flipArg/equeue), 2 MiB dmem budget management (pit-stop portables: texheap hooks verified 10/10, best-fit allocator, PRT sparse arena)
 2. plat_* platform family + guest layout (measure Crema VA reservation; 45 s regen acceptable per pit-stop correction)
-3. Cleanup tail: MKWV00038-43 uninstall status + v47/v48 tile retention plan.
+3. Cleanup: COMPLETE — all 25 historical test tiles uninstalled + verified (ps4_list_apps); remaining MKWV = 00044/45/46 only; all 42 user tiles untouched. Console app count 45 (42 keepers + 3).
 Operator: leave console as-is (parked proof-of-pixels).
